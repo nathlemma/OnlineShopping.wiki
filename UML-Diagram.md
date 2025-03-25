@@ -1,4 +1,7 @@
+ Customer "1" -- "0..*" Order : has
+ Order "1" -- "0..*" OrderItem : contains
+ Product "1" -- "0..*" OrderItem : included in
 
 
 
-![Screenshot 2025-03-24 at 11 13 45 PM](https://github.com/user-attachments/assets/796bb854-8fe1-4d4e-a12b-2398d66abdf6)
+![Screenshot 2025-03-24 at 11 19 22 PM](https://github.com/user-attachments/assets/4d2f2abe-4006-497c-a978-55f915cf460e)
